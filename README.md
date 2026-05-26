@@ -12,22 +12,6 @@ Attendance Management System is a web application based on Laravel which keeps t
 - PHP
 - LARAVEL
 
-## Demo
-<a href="http://ams.alihost.co">Demo link</a> 
-
-  ### Admin credential
-    username:ali@aliatayee.com
-    password:ali123
-
-
-### Install & Setup
-
-To setup and install Attendance Management System project, follow the below steps:
-- Clone this project by the command: 
-
-```
-$ git clone https://github.com/aliatayee/Attendance_Management_System
-```
 
 - Then switch to the project folder by the bellow query:
 
@@ -77,13 +61,6 @@ $ php artisan serve
 - Composer installed
 - IDE to edit and run the code (We use Visual Studio Code 🔥).
 - Git to versionning your work.
-
-### Authors
-👤 **Ali**
-
-- GitHub: [@aliatayee](https://github.com/aliatayee)
-- Twitter: [@aqaatayee](https://twitter.com/aqaatayee)
-
 
 ## 🤝 Contributing
 Contributions, issues, and feature requests are welcome!
